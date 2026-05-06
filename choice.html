@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: lightcyan;
+        font-family: Arial;
+        color: black;
+      }
+      h1 {
+        color: darkviolet;
+      }
+      button {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+    </style>
+
+    <title>My Choice Page</title>
+  </head>
+  <body>
+        <h1>My Choice Page</h1>
+        <p>Choose what you like:</p>
+        <button onclick="document.getElementById('message').innerHTML = 'You chose Movies'">Movies</button>
+        <button onclick="document.getElementById('message').innerHTML = 'You chose Sports!'">Sports</button>
+        <button onclick="document.getElementById('message').innerHTML = 'You chose Travel!'">Travel</button>
+        <p id="message"></p>
+  </body>
+</html>
+
